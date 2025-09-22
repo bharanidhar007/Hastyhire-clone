@@ -1,0 +1,1 @@
+export default function Cancel(){ return <div style={{padding:30}}><h2>Payment canceled</h2></div> }

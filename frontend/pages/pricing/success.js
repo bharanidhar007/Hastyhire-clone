@@ -1,0 +1,1 @@
+export default function Success(){ return <div style={{padding:30}}><h2>Payment success</h2><p>Thank you.</p></div> }
